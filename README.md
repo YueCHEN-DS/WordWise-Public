@@ -24,6 +24,8 @@ your existing account. The hosted portal is now v2.0; the desktop downloads
 below are WordWise v2.0.0 for Windows x64. This repository continues to provide selected desktop source
 and core algorithms, rather than the hosted service's complete source code.
 
+**The online version now support the Email Binding Service to keep your account safe**
+
 - Practise English vocabulary with Chinese or French answers.
 - Choose a French, Chinese or English interface. The first visit follows your
   browser language: French → French, Chinese → Chinese, otherwise English.
