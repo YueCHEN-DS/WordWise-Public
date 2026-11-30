@@ -26,6 +26,8 @@ en version v2.0 ; les téléchargements de l’application de bureau ci-dessous
 correspondent à WordWise v2.0.0 pour Windows x64. Ce dépôt publie une sélection du code de l’application
 de bureau et de ses algorithmes, sans inclure le code complet du service hébergé.
 
+**La version en ligne prend désormais en charge le service de liaison par e-mail, afin de garantir la sécurité de votre compte.**
+
 - Révisez le vocabulaire anglais en répondant en chinois ou en français.
 - Choisissez une interface en français, en chinois ou en anglais. À la première
   visite, la langue du navigateur détermine l’interface : français → français,
