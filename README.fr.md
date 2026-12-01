@@ -11,6 +11,8 @@ avec des séances ciblées et une mémorisation durable. Elle vous permet de cr�
 votre liste personnelle, de vous entraîner à votre rythme, de revoir vos erreurs
 et de repérer les mots que vous confondez le plus souvent.
 
+Vous pouvez [faire un exercice dans votre navigateur](https://wordwise.dpdns.org/introduction/fr#try) sans vous connecter.
+
 **Nous publions désormais une partie des algorithmes de l’application.**
 
 L’application de bureau est conçue pour fonctionner localement. Les résultats

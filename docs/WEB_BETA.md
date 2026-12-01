@@ -2,13 +2,12 @@
 
 [Open the portal](https://wordwise.dpdns.org/) in your browser. Public
 registration is available, and existing users can keep using their accounts.
-The desktop packages linked from the main README remain v1.0.
+See the [Downloads section](../README.md#downloads) for the current Windows packages.
 
 ## Start a study session
 
-1. Register or sign in. New registrations receive **10 AI credits and 100
-   learning points**. When the daily registration limit is reached, try again
-   after the next Shanghai midnight; existing accounts can still sign in.
+1. Register or sign in. See the [beta introduction](https://wordwise.dpdns.org/introduction#cost)
+   for the current starting credits and learning points.
 2. Open **Settings & vocabulary → Language** to choose the interface language.
    The login card also has a compact selector. A saved choice overrides browser
    detection; without one, French and Chinese browsers select their matching
@@ -39,14 +38,8 @@ remains a public beta, including Chinese study. AI feedback is a learning aid
 and may be wrong; broader model-quality and stable-release qualification remain
 unfinished. Responses may take longer while a provider request is retried.
 
-- **50 successful registrations per Shanghai calendar day**, shared by the
-  service. Existing accounts remain usable when registration is full.
-- **100 outbound AI calls per Shanghai calendar day**, shared across all
-  accounts, including administrator/test accounts, retries, internal AI reviews
-  and provider connection tests. One action can cause more than one outbound
-  call. Local and cached actions do not consume a provider call.
-- Limits reset at **00:00 Asia/Shanghai (UTC+8)**. AI credits are separate from
-  this service-wide provider-call limit; unused credits do not bypass it.
+Check the [live portal](https://wordwise.dpdns.org/) for current registration
+and usage notices.
 
 The web service stores your account and learning data on its server. See its
 [privacy notice](https://wordwise.dpdns.org/privacy.html) and
@@ -62,8 +55,7 @@ description in the README applies to the desktop edition.
 - Added an upgrade notice shown until each eligible user acknowledges it. It
   describes the update and the **one-time 15 AI-credit gift** for accounts
   existing at the v2.0 upgrade. Acknowledgment is saved to the account.
-- The upgrade gift is **not** an ongoing grant or a new-signup bonus. New
-  registrations receive the normal **10 AI credits and 100 learning points**.
+- At launch, new registrations received **10 AI credits and 100 learning points**.
 - Moved the learning-screen interface-language control into Settings, reclaiming
   the space formerly occupied by the floating top row. Kept the compact login
   selector, browser detection and saved choices.

@@ -4,6 +4,9 @@ This repository publishes selected desktop source, core algorithms and support
 tools. The hosted web portal is a separate service. Its backend, deployment
 configuration and operator material are not part of this update.
 
+The [learning examples](LEARNING_EXAMPLES.md) show a short practice round and a
+sample word list you can import.
+
 ## Check the staged public source
 
 ```bash
