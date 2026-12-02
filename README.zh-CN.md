@@ -35,6 +35,8 @@ WordWise 是一款桌面英语词汇学习应用，帮助你专注练习并巩�
 
 <!-- wordwise-web-v2:end -->
 
+现在可以在网页版的个人易混图里练习容易混淆的单词，练完还能接着做原来的题。想试试 [GRE 模拟考试](https://gre.noveltysip.com)？发邮件到 feedback@wordwise.dpdns.org 申请试用即可。
+
 ## 主要功能
 
 - 随机、顺序和自适应练习模式
