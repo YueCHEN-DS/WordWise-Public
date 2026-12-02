@@ -42,6 +42,8 @@ and core algorithms, rather than the hosted service's complete source code.
 
 <!-- wordwise-web-v2:end -->
 
+You can now practise words you mix up in the web Confusion Map without losing your place. Want to try the [GRE mock test](https://gre.noveltysip.com)? Email feedback@wordwise.dpdns.org to request access.
+
 ## Highlights
 
 - Random, sequential, and adaptive practice modes

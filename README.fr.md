@@ -45,6 +45,8 @@ de bureau et de ses algorithmes, sans inclure le code complet du service héberg
 
 <!-- wordwise-web-v2:end -->
 
+Depuis la carte des confusions de WordWise Web, vous pouvez maintenant réviser les mots que vous confondez, puis reprendre là où vous en étiez. Pour essayer le [test blanc du GRE](https://gre.noveltysip.com), écrivez à feedback@wordwise.dpdns.org pour demander un accès.
+
 ## Fonctionnalités
 
 - Modes de pratique aléatoire, dans l’ordre et adaptatif
