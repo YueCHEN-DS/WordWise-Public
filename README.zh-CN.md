@@ -80,7 +80,7 @@ npm run check:package-files
 
 ### 在线体验版现已开放：[WordWise-Web](https://wordwise.stream)
 
-- [WordWise v2.2（Windows x64）](https://wordwise.stream/download)，安装包待发布。
+- [WordWise v2.2（Windows x64）](https://wordwise.stream/download)。首次使用 AI 功能时，WordWise 会在应用内下载模型。
 
 **如有任何问题，或希望申请一年的免费试用，请联系开发者：feedback@wordwise.stream。**
 

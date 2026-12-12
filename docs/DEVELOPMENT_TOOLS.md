@@ -74,8 +74,8 @@ is opt-in with `WORDWISE_BUNDLE_MODELS=1` and requires the model files reference
 by the existing build script. These files are not supplied by this repository.
 Use only vocabulary, audio and models you are allowed to redistribute.
 
-The existing desktop package version remains **1.0.0**. The hosted portal's
-v2.0 label does not change it.
+The public source snapshot uses version **1.0.0**. The current
+[Windows installer](https://wordwise.stream/download) is **2.2.0**.
 
 ## Tests
 

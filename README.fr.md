@@ -94,7 +94,7 @@ npm run check:package-files
 
 ### La version d’essai en ligne est disponible sur [WordWise-Web](https://wordwise.stream)
 
-- [WordWise v2.2 pour Windows x64](https://wordwise.stream/download) (programme d’installation à venir).
+- [WordWise v2.2 pour Windows x64](https://wordwise.stream/download). WordWise télécharge le modèle d’IA la première fois que vous en avez besoin.
 
 **Pour toute question ou pour demander un essai gratuit d’un an, contactez le développeur à feedback@wordwise.stream.**
 

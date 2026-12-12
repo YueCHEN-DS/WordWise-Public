@@ -89,7 +89,7 @@ npm run check:package-files
 ## Downloads
 ### We are now provide the online trail version which is accessible in [WordWise-Web](https://wordwise.stream)
 
-- [WordWise v2.2 for Windows x64](https://wordwise.stream/download) (installer pending).
+- [WordWise v2.2 for Windows x64](https://wordwise.stream/download). WordWise downloads the AI model the first time you need it.
 
 **If you have any questions, contact to the developer at feedback@wordwise.stream for one year free trial**
 

@@ -1,12 +1,12 @@
-# WordWise Web v2.0 public beta
+# WordWise Web v2.2 public beta
 
-[Open the portal](https://wordwise.dpdns.org/) in your browser. Public
+[Open the portal](https://wordwise.stream/) in your browser. Public
 registration is available, and existing users can keep using their accounts.
 See the [Downloads section](../README.md#downloads) for the current Windows packages.
 
 ## Start a study session
 
-1. Register or sign in. See the [beta introduction](https://wordwise.dpdns.org/introduction#cost)
+1. Register or sign in. See the [beta introduction](https://wordwise.stream/introduction#cost)
    for the current starting credits and learning points.
 2. Open **Settings & vocabulary → Language** to choose the interface language.
    The login card also has a compact selector. A saved choice overrides browser
@@ -38,12 +38,12 @@ remains a public beta, including Chinese study. AI feedback is a learning aid
 and may be wrong; broader model-quality and stable-release qualification remain
 unfinished. Responses may take longer while a provider request is retried.
 
-Check the [live portal](https://wordwise.dpdns.org/) for current registration
+Check the [live portal](https://wordwise.stream/) for current registration
 and usage notices.
 
 The web service stores your account and learning data on its server. See its
-[privacy notice](https://wordwise.dpdns.org/privacy.html) and
-[terms](https://wordwise.dpdns.org/terms.html). The desktop app's local-storage
+[privacy notice](https://wordwise.stream/privacy.html) and
+[terms](https://wordwise.stream/terms.html). The desktop app's local-storage
 description in the README applies to the desktop edition.
 
 ## Web changelog — 6 October 2026
@@ -62,4 +62,4 @@ description in the README applies to the desktop edition.
 - Shortened the localized French-mode beta notice and retained the shared
   registration and AI-call limits.
 
-Questions or feedback: [feedback@wordwise.dpdns.org](mailto:feedback@wordwise.dpdns.org).
+Questions or feedback: [feedback@wordwise.stream](mailto:feedback@wordwise.stream).
