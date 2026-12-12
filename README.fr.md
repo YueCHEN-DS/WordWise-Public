@@ -11,7 +11,7 @@ avec des séances ciblées et une mémorisation durable. Elle vous permet de cr�
 votre liste personnelle, de vous entraîner à votre rythme, de revoir vos erreurs
 et de repérer les mots que vous confondez le plus souvent.
 
-Vous pouvez [faire un exercice dans votre navigateur](https://wordwise.dpdns.org/introduction/fr#try) sans vous connecter.
+Vous pouvez [faire un exercice dans votre navigateur](https://wordwise.stream/introduction/fr#try) sans vous connecter.
 
 **Nous publions désormais une partie des algorithmes de l’application.**
 
@@ -20,12 +20,11 @@ d’apprentissage restent sur votre appareil. Un modèle de langage local peut,
 en option, fournir un retour sémantique sur vos réponses écrites.
 
 <!-- wordwise-web-v2:begin -->
-## WordWise Web v2.0 — Bêta publique
+## WordWise Web v2.2 — Bêta publique
 
-**[Ouvrir WordWise Web](https://wordwise.dpdns.org/)** pour créer un compte ou
-vous connecter avec votre compte existant. Le portail en ligne est désormais
-en version v2.0 ; les téléchargements de l’application de bureau ci-dessous
-correspondent à WordWise v2.0.0 pour Windows x64. Ce dépôt publie une sélection du code de l’application
+**[Ouvrir WordWise Web](https://wordwise.stream/)** pour créer un compte ou
+vous connecter avec votre compte existant. Nous avons changé d’adresse après que des visiteurs ont signalé des alertes de
+fraude ou de sécurité à l’ancienne adresse. Ce dépôt publie une sélection du code de l’application
 de bureau et de ses algorithmes, sans inclure le code complet du service hébergé.
 
 **La version en ligne prend désormais en charge le service de liaison par e-mail, afin de garantir la sécurité de votre compte.**
@@ -45,7 +44,7 @@ de bureau et de ses algorithmes, sans inclure le code complet du service héberg
 
 <!-- wordwise-web-v2:end -->
 
-Depuis la carte des confusions de WordWise Web, vous pouvez maintenant réviser les mots que vous confondez, puis reprendre là où vous en étiez. Pour essayer le [test blanc du GRE](https://gre.noveltysip.com), écrivez à feedback@wordwise.dpdns.org pour demander un accès.
+Depuis la carte des confusions de WordWise Web, vous pouvez maintenant réviser les mots que vous confondez, puis reprendre là où vous en étiez. Pour essayer le [test blanc du GRE](https://gre.wordwise.stream/), écrivez à feedback@wordwise.stream pour demander un accès.
 
 ## Fonctionnalités
 
@@ -93,15 +92,11 @@ npm run check:package-files
 
 ## Téléchargements
 
-### La version d’essai en ligne est disponible sur [WordWise-Web](https://wordwise.dpdns.org)
+### La version d’essai en ligne est disponible sur [WordWise-Web](https://wordwise.stream)
 
-- Baidu Netdisk : [WordWise v2.0.0 — Windows x64](https://pan.baidu.com/s/1LD4QVatnQr7FSxPloC1c5A), code d’accès : vjra
-- Google Drive : [WordWise v2.0.0 — Windows x64](https://drive.google.com/drive/folders/1jb0jFgo42EUx7rVZQSWyhnYVrrr3LOGF?usp=sharing)
+- [WordWise v2.2 pour Windows x64](https://wordwise.stream/download) (programme d’installation à venir).
 
-**Slim** télécharge le modèle dans l’application ; **Full** l’inclut.
-Gardez l’EXE d’installation et l’archive Full dans le même dossier.
-
-**Pour toute question ou pour demander un essai gratuit d’un an, contactez le développeur à feedback@wordwise.dpdns.org.**
+**Pour toute question ou pour demander un essai gratuit d’un an, contactez le développeur à feedback@wordwise.stream.**
 
 ## Licence
 

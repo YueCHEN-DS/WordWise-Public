@@ -9,7 +9,7 @@
 WordWise 是一款桌面英语词汇学习应用，帮助你专注练习并巩固长期记忆。
 你可以建立个人词表，按自己的节奏学习，复习错题，并查看容易混淆的单词。
 
-想先试试的话，可以[在浏览器里做一道题](https://wordwise.dpdns.org/introduction/zh#try)，不用登录。
+想先试试的话，可以[在浏览器里做一道题](https://wordwise.stream/introduction/zh#try)，不用登录。
 
 **我们现已公开应用的部分核心算法。**
 
@@ -17,10 +17,10 @@ WordWise 是一款桌面英语词汇学习应用，帮助你专注练习并巩�
 为输入的答案提供语义反馈。
 
 <!-- wordwise-web-v2:begin -->
-## WordWise Web v2.0 — 公开测试版
+## WordWise Web v2.2 — 公开测试版
 
-**[打开 WordWise Web](https://wordwise.dpdns.org/)**，注册新账户或使用已有账户登录。
-在线平台现为 v2.0；下方提供 WordWise v2.0.0 Windows x64 桌面版下载。本仓库公开部分桌面应用源码和
+**[打开 WordWise Web](https://wordwise.stream/)**，注册新账户或使用已有账户登录。
+有访客反馈旧网址出现欺诈或安全警告，因此我们更换了域名。本仓库公开部分桌面应用源码和
 核心算法，并不包含在线服务的完整源码。
 
 **网页版现已支持邮箱绑定服务，以保障您的账户安全。**
@@ -35,7 +35,7 @@ WordWise 是一款桌面英语词汇学习应用，帮助你专注练习并巩�
 
 <!-- wordwise-web-v2:end -->
 
-现在可以在网页版的个人易混图里练习容易混淆的单词，练完还能接着做原来的题。想试试 [GRE 模拟考试](https://gre.noveltysip.com)？发邮件到 feedback@wordwise.dpdns.org 申请试用即可。
+现在可以在网页版的个人易混图里练习容易混淆的单词，练完还能接着做原来的题。想试试 [GRE 模拟考试](https://gre.wordwise.stream/)？发邮件到 feedback@wordwise.stream 申请试用即可。
 
 ## 主要功能
 
@@ -78,15 +78,11 @@ npm run check:package-files
 
 ## 下载
 
-### 在线体验版现已开放：[WordWise-Web](https://wordwise.dpdns.org)
+### 在线体验版现已开放：[WordWise-Web](https://wordwise.stream)
 
-- 百度网盘：[WordWise v2.0.0 — Windows x64](https://pan.baidu.com/s/1LD4QVatnQr7FSxPloC1c5A)，提取码：vjra
-- Google Drive：[WordWise v2.0.0 — Windows x64](https://drive.google.com/drive/folders/1jb0jFgo42EUx7rVZQSWyhnYVrrr3LOGF?usp=sharing)
+- [WordWise v2.2（Windows x64）](https://wordwise.stream/download)，安装包待发布。
 
-**Slim** 版在应用内下载模型；**Full** 版已包含模型，安装时请将安装 EXE
-与配套归档文件放在同一文件夹中。
-
-**如有任何问题，或希望申请一年的免费试用，请联系开发者：feedback@wordwise.dpdns.org。**
+**如有任何问题，或希望申请一年的免费试用，请联系开发者：feedback@wordwise.stream。**
 
 ## 许可证
 

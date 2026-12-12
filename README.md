@@ -10,7 +10,7 @@ WordWise is a desktop English vocabulary learning app for focused practice and
 long-term retention. It helps learners build a personal word list, practise at
 their own pace, review mistakes, and see which words are easiest to confuse.
 
-You can [try a word in your browser](https://wordwise.dpdns.org/introduction#try) without signing in.
+You can [try a word in your browser](https://wordwise.stream/introduction#try) without signing in.
 
 **We are now releasing some parts of its core algorithms**
 
@@ -19,11 +19,11 @@ optional local language-model support can provide semantic feedback for typed
 answers.
 
 <!-- wordwise-web-v2:begin -->
-## WordWise Web v2.0 — Public Beta
+## WordWise Web v2.2 — Public Beta
 
-**[Open WordWise Web](https://wordwise.dpdns.org/)** to register or sign in with
-your existing account. The hosted portal is now v2.0; the desktop downloads
-below are WordWise v2.0.0 for Windows x64. This repository continues to provide selected desktop source
+**[Open WordWise Web](https://wordwise.stream/)** to register or sign in with
+your existing account. We moved after some visitors reported fraud or security
+warnings at the old address. This repository continues to provide selected desktop source
 and core algorithms, rather than the hosted service's complete source code.
 
 **The online version now support the Email Binding Service to keep your account safe**
@@ -42,7 +42,7 @@ and core algorithms, rather than the hosted service's complete source code.
 
 <!-- wordwise-web-v2:end -->
 
-You can now practise words you mix up in the web Confusion Map without losing your place. Want to try the [GRE mock test](https://gre.noveltysip.com)? Email feedback@wordwise.dpdns.org to request access.
+You can now practise words you mix up in the web Confusion Map without losing your place. Want to try the [GRE mock test](https://gre.wordwise.stream/)? Email feedback@wordwise.stream to request access.
 
 ## Highlights
 
@@ -87,14 +87,11 @@ npm run check:package-files
 <!-- wordwise-public-tools:end -->
 
 ## Downloads
-### We are now provide the online trail version which is accessible in [WordWise-Web](https://wordwise.dpdns.org)
-- Baidu Netdisk: [WordWise v2.0.0 — Windows x64](https://pan.baidu.com/s/1LD4QVatnQr7FSxPloC1c5A) code: vjra
-- Google Drive: [WordWise v2.0.0 — Windows x64](https://drive.google.com/drive/folders/1jb0jFgo42EUx7rVZQSWyhnYVrrr3LOGF?usp=sharing)
+### We are now provide the online trail version which is accessible in [WordWise-Web](https://wordwise.stream)
 
-**Slim** downloads the model inside the app; **Full** includes it and requires
-the setup EXE and archive to stay together.
+- [WordWise v2.2 for Windows x64](https://wordwise.stream/download) (installer pending).
 
-**If you have any questions, contact to the developer at feedback@wordwise.dpdns.org for one year free trial**
+**If you have any questions, contact to the developer at feedback@wordwise.stream for one year free trial**
 
 ## License
 
